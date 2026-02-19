@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>Habit Tracker</h1>
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+        </header>
+
+        <main class="main-content">
+            <aside class="sidebar">
+                <div class="add-habit-section">
+                    <h3>Add New Habit</h3>
+                    <input type="text" id="habitName" placeholder="Habit name" maxlength="30">
+                    <input type="color" id="habitColor" value="#4CAF50">
+                    <button id="addHabitBtn" class="btn btn-primary">Add Habit</button>
+                </div>
+
+                <div class="habits-list">
+                    <h3>Your Habits</h3>
+                    <div id="habitsList" class="habits-container"></div>
+                </div>
+            </aside>
+
+            <section class="calendar-section">
+                <div class="calendar-header">
+                    <button id="prevMonth" class="nav-btn" aria-label="Previous month">‹</button>
+                    <h2 id="currentMonth">January 2024</h2>
+                    <button id="nextMonth" class="nav-btn" aria-label="Next month">›</button>
+                </div>
+
+                <div class="calendar-container">
+                    <div class="weekdays">
+                        <div class="weekday">Sun</div>
+                        <div class="weekday">Mon</div>
+                        <div class="weekday">Tue</div>
+                        <div class="weekday">Wed</div>
+                        <div class="weekday">Thu</div>
+                        <div class="weekday">Fri</div>
+                        <div class="weekday">Sat</div>
+                    </div>
+                    <div id="calendarGrid" class="calendar-grid"></div>
+                </div>
+
+                <div class="stats-section">
+                    <div class="stat-card">
+                        <div class="stat-value" id="currentStreak">0</div>
+                        <div class="stat-label">Current Streak</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="longestStreak">0</div>
+                        <div class="stat-label">Longest Streak</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalCompletions">0</div>
+                        <div class="stat-label">Total Completions</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
